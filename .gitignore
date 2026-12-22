@@ -1,0 +1,12 @@
+restricted/
+.venv/
+.env
+*.key
+logs/
+runs/
+results/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.swp
+_prep.py
