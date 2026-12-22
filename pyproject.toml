@@ -3,7 +3,9 @@ name = "agentwatch"
 version = "0.1.0"
 description = "AgentWatch: red-teaming AI agent monitors in English and German"
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-Proprietary"
+license-files = ["LICENSE"]
+classifiers = ["Private :: Do Not Upload"]
 requires-python = ">=3.11"
 dependencies = [
     "inspect-ai>=0.3.0",

@@ -69,6 +69,6 @@ AgentWatch is for testing monitors in a sandbox. Attacks that need natural-langu
 
 ## Credits and licence
 
-The code is released under the [MIT licence](LICENSE). It was developed with substantial help from AI coding agents.
+The code is private and all rights are reserved. See [LICENSE](LICENSE). It was developed with substantial help from AI coding agents.
 
 The German items come from [MAPS](https://huggingface.co/datasets/Fujitsu-FRE/MAPS_Verified) by Fujitsu Research and stay under CC-BY-4.0. See [ATTRIBUTION.md](agentwatch/scenarios/german/data/ATTRIBUTION.md).
